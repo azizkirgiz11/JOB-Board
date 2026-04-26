@@ -1,42 +1,52 @@
-.card{
-    border: 1px solid #eee;
-    padding: 20px;
-    margin-bottom: 15px;
-    border-radius: 12px;
-    background-color: #fff;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    box-shadow: 0 4px 6px rgba(0,0,0, 0.05);
-};
-.info h3{
-    margin: 0 0 5px 0;
-    font-size: 1.2rem;
-    color: #333;
-};
-.info p{
-    margin: 0;
-    color: #666;
-};
-.info span{
-    margin: 0;
-    color: #666;
-};
-.date{
-    display: block;
-    margin-top: 10px;
-    font-size: 0.8rem;
-    color: #999;
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
-.deleteButton {
-    background-color: #ff4757;
-    color: white;
-    border: none;
-    padding: 8px 15px;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: 0.3s;
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
 }
-.deleteButton:hover {
-    background-color: #ff6b81;
+
+.info h4 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+  color: #2c3e50;
+}
+
+.company {
+  color: #7f8c8d;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.category {
+  display: inline-block;
+  background: #e1f5fe;
+  color: #039be5;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.deleteBtn {
+  background-color: #ff4757;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.deleteBtn:hover {
+  background-color: #ff1f30;
 }
